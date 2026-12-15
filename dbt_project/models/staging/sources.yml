@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+    - name: staging
+    database: retail_dw
+    schema: staging
+    tables:
+            - name: orders
+            - name: order_items
+            - name: customers
+            - name: addresses
+            - name: products
+            - name: categories
