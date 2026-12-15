@@ -1,5 +1,5 @@
 # retail-data-platform
-I use Python for extract and load because e easy to run and I fit see logs when e fail.
+I use Python for extract and load because it is easy to run and I can logs whenever it’s fail.
 
 Source is from Supabase shop schema. I load it to staging, then use dbt to build star schema for analytics.
 Fact table is fact_order_items, one row is one order item.
